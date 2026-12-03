@@ -1,6 +1,6 @@
 ---
 # defaults file for pandoc
-pandoc_ver: '3.6.4'
+pandoc_ver: '3.14'
 pandoc_arch_map:
   386: i386
   aarch64: arm64
@@ -289,3 +289,136 @@ pandoc_checksums:
     linux-amd64: sha256:5def6e1ff535e397becce292ee97767a947306150b9fb1488003b67ac3417c5e
     # https://github.com/jgm/pandoc/releases/download/3.6.4/pandoc-3.6.4-windows-x86_64.zip
     windows-x86_64: sha256:a9e5feb3d56d2fb0e3e765d1c33b8ee6b72e6963d7de31504edeec8cd1be34b1
+  '3.7':
+    # https://github.com/jgm/pandoc/releases/download/3.7/pandoc-3.7-linux-arm64.tar.gz
+    linux-arm64: sha256:593acb1ee3cc8a53829b7704b3b0963c60c42bbee0c41269f29395cbbe28fc25
+    # https://github.com/jgm/pandoc/releases/download/3.7/pandoc-3.7-linux-amd64.tar.gz
+    linux-amd64: sha256:8e6dcc02c3b14b0dbd537446b5d32f0bb4a15503ad8138d15d22006f97487a53
+    # https://github.com/jgm/pandoc/releases/download/3.7/pandoc-3.7-windows-x86_64.zip
+    windows-x86_64: sha256:d788b437670d369d8a034f4a791b788cb0bb9d92ce3cac35a27e938122ad0fbe
+  '3.7.0.1':
+    # https://github.com/jgm/pandoc/releases/download/3.7.0.1/pandoc-3.7.0.1-linux-arm64.tar.gz
+    linux-arm64: sha256:d045b81998f932df9c8876a07db01ccacf42e2117384029c46d5b83b46ef71e5
+    # https://github.com/jgm/pandoc/releases/download/3.7.0.1/pandoc-3.7.0.1-linux-amd64.tar.gz
+    linux-amd64: sha256:73824100c139dfa5917a45974513d6dbdaf03658424000ddef8c4b0cde7cce88
+    # https://github.com/jgm/pandoc/releases/download/3.7.0.1/pandoc-3.7.0.1-windows-x86_64.zip
+    windows-x86_64: sha256:d695e2c7a1e9ea50d9e2cab5022a1c27f83d160cb5b1bdebafda411281be74d1
+  '3.7.0.2':
+    # https://github.com/jgm/pandoc/releases/download/3.7.0.2/pandoc-3.7.0.2-linux-arm64.tar.gz
+    linux-arm64: sha256:4ef2997ff0fa7f86ada5a217722f4f732293e38518b4442ececce16628bd0e44
+    # https://github.com/jgm/pandoc/releases/download/3.7.0.2/pandoc-3.7.0.2-linux-amd64.tar.gz
+    linux-amd64: sha256:8f8f67fdd540b6519326b0ac49d5c55c5d5d15e43920e80a086e02c8aff83268
+    # https://github.com/jgm/pandoc/releases/download/3.7.0.2/pandoc-3.7.0.2-windows-x86_64.zip
+    windows-x86_64: sha256:14fa62cf39c930958818ecead2a6afe93f6e640cb4f510ffe6f9b486dce0ba13
+  '3.8':
+    # https://github.com/jgm/pandoc/releases/download/3.8/pandoc-3.8-linux-arm64.tar.gz
+    linux-arm64: sha256:87cac7b2b02495c0533f75193b40837c50c5c313d905b19829c721d617a073b9
+    # https://github.com/jgm/pandoc/releases/download/3.8/pandoc-3.8-linux-amd64.tar.gz
+    linux-amd64: sha256:1a035c1f7d295c353f614461fa4bc13d703c0e865387d44341d1556d703de59a
+    # https://github.com/jgm/pandoc/releases/download/3.8/pandoc-3.8-windows-x86_64.zip
+    windows-x86_64: sha256:3c72ee9966d2a35ebb59873967e496f5fe745c15cf9e825947dc745d19b36bad
+  '3.8.1':
+    # https://github.com/jgm/pandoc/releases/download/3.8.1/pandoc-3.8.1-linux-arm64.tar.gz
+    linux-arm64: sha256:b333dd83017cd0ca3748146c051034fff4eb0b05677e47f1aea36aa5240fd3b5
+    # https://github.com/jgm/pandoc/releases/download/3.8.1/pandoc-3.8.1-linux-amd64.tar.gz
+    linux-amd64: sha256:2d9086a2d01e7887797e0cc4f07a8fa6008b34f89612dd9214192c0008ab58ab
+    # https://github.com/jgm/pandoc/releases/download/3.8.1/pandoc-3.8.1-windows-x86_64.zip
+    windows-x86_64: sha256:5c9d9a6d774cae5ecb22a17591b0cf5355565ffeeab746d8b67ee194a2d5a849
+  '3.8.2':
+    # https://github.com/jgm/pandoc/releases/download/3.8.2/pandoc-3.8.2-linux-arm64.tar.gz
+    linux-arm64: sha256:898b5c1f6bcab8a60253cca1027e43476efa22d1ce99232bb958cd11803bcb90
+    # https://github.com/jgm/pandoc/releases/download/3.8.2/pandoc-3.8.2-linux-amd64.tar.gz
+    linux-amd64: sha256:3252c5fd8234925f46973f4f17f852ccda64777a0c631d5735861c7eb4d69132
+    # https://github.com/jgm/pandoc/releases/download/3.8.2/pandoc-3.8.2-windows-x86_64.zip
+    windows-x86_64: sha256:3bcdc5c77ae5bd5406100c2c4bfdc8d17d5e4d756ad35f1791aa805282dcb33e
+  '3.8.2.1':
+    # https://github.com/jgm/pandoc/releases/download/3.8.2.1/pandoc-3.8.2.1-linux-arm64.tar.gz
+    linux-arm64: sha256:852e898c2490fa840ae75a8b6af8a6c9d6d63b77ef170c32ec3a17958464d929
+    # https://github.com/jgm/pandoc/releases/download/3.8.2.1/pandoc-3.8.2.1-linux-amd64.tar.gz
+    linux-amd64: sha256:b362815e21d8ad3629c124aa92baf54558da086ad72374b4f6fdd97b9f3275b0
+    # https://github.com/jgm/pandoc/releases/download/3.8.2.1/pandoc-3.8.2.1-windows-x86_64.zip
+    windows-x86_64: sha256:ded73890567ae71b945c8b36b8b33f89b5ed7357a9156a233445b46f92a5bc82
+  '3.8.3':
+    # https://github.com/jgm/pandoc/releases/download/3.8.3/pandoc-3.8.3-linux-arm64.tar.gz
+    linux-arm64: sha256:166a5a37387eb10bd4c4f242a8109beef755ac1e8d4eb039c6b5ebd1d918d8d7
+    # https://github.com/jgm/pandoc/releases/download/3.8.3/pandoc-3.8.3-linux-amd64.tar.gz
+    linux-amd64: sha256:c224fab89f827d3623380ecb7c1078c163c769c849a14ac27e8d3bfbb914c9b4
+    # https://github.com/jgm/pandoc/releases/download/3.8.3/pandoc-3.8.3-windows-x86_64.zip
+    windows-x86_64: sha256:a77c14078a5c4c6e396d5f5c03f4849eff4a858414bb9e69560bb35528cbf57a
+  '3.9':
+    # https://github.com/jgm/pandoc/releases/download/3.9/pandoc-3.9-linux-arm64.tar.gz
+    linux-arm64: sha256:e09b97d7313bd417a35bde6c747c458486ec84f696e1cfd0f8c527cd69c89433
+    # https://github.com/jgm/pandoc/releases/download/3.9/pandoc-3.9-linux-amd64.tar.gz
+    linux-amd64: sha256:872a10c7ec29d5278831d855b11bd4ade0df4d5ec9a089a3197bc63a37eb4003
+    # https://github.com/jgm/pandoc/releases/download/3.9/pandoc-3.9-windows-x86_64.zip
+    windows-x86_64: sha256:edccdaa95b5a33b3320187f0e291d58a232e21318a8081750bd31f847e598d18
+  '3.9.0.1':
+    # https://github.com/jgm/pandoc/releases/download/3.9.0.1/pandoc-3.9.0.1-linux-arm64.tar.gz
+    linux-arm64: sha256:78e45afec64fd17b0badebb8b8b7202c84865afec66f8156e279e0fc7a2f4d9e
+    # https://github.com/jgm/pandoc/releases/download/3.9.0.1/pandoc-3.9.0.1-linux-amd64.tar.gz
+    linux-amd64: sha256:59ba9a300f90999f648445578d45258305b336929f2d7acaa802e724a419615c
+    # https://github.com/jgm/pandoc/releases/download/3.9.0.1/pandoc-3.9.0.1-windows-x86_64.zip
+    windows-x86_64: sha256:5877f28018af6bbc76238600b75bc0829b450e92b0daaae0ad4927696c9d2460
+  '3.9.0.2':
+    # https://github.com/jgm/pandoc/releases/download/3.9.0.2/pandoc-3.9.0.2-linux-arm64.tar.gz
+    linux-arm64: sha256:b6d21e8f9c3b15744f5a7ab40248019157ed7793875dbe0383d4c82ff572b528
+    # https://github.com/jgm/pandoc/releases/download/3.9.0.2/pandoc-3.9.0.2-linux-amd64.tar.gz
+    linux-amd64: sha256:a69abfababda8a56969a254b09f9553a7be89ddec00d4e0fe9fd585d71a67508
+    # https://github.com/jgm/pandoc/releases/download/3.9.0.2/pandoc-3.9.0.2-windows-x86_64.zip
+    windows-x86_64: sha256:c97542f2800f446e788d9f74237856d995421ad1bb3cc8324286840c5f272d3a
+  '3.10':
+    # https://github.com/jgm/pandoc/releases/download/3.10/pandoc-3.10-linux-arm64.tar.gz
+    linux-arm64: sha256:55413dfb0c1aec861641fe858f1f73e84848f3db497b1c0c02e62887ea76f4a4
+    # https://github.com/jgm/pandoc/releases/download/3.10/pandoc-3.10-linux-amd64.tar.gz
+    linux-amd64: sha256:e0f8af62d0f267d22baa5bcefe6d5dda3a097ccc60de794b759fe03159923244
+    # https://github.com/jgm/pandoc/releases/download/3.10/pandoc-3.10-windows-x86_64.zip
+    windows-x86_64: sha256:bb808d00fd58762299d64582a9b4c3e4b106cd929e62c5f19bcdcb496f1e54ae
+  '3.10.1':
+    # https://github.com/jgm/pandoc/releases/download/3.10.1/pandoc-3.10.1-linux-arm64.tar.gz
+    linux-arm64: sha256:cd3963da375793a4804c65ae538b4f7b9c23f87cac7f6c74a1cf5e2fff7e8d59
+    # https://github.com/jgm/pandoc/releases/download/3.10.1/pandoc-3.10.1-linux-amd64.tar.gz
+    linux-amd64: sha256:72948bf5784f560d5ad1876709daca27e0667f262da727bb33f77b58e52df2f5
+    # https://github.com/jgm/pandoc/releases/download/3.10.1/pandoc-3.10.1-windows-x86_64.zip
+    windows-x86_64: sha256:4725a1883e2171c2e181e6fd45003acb59ca4e9cbe031fdd3b79ef0d697d36aa
+  '3.10.2':
+    # https://github.com/jgm/pandoc/releases/download/3.10.2/pandoc-3.10.2-linux-arm64.tar.gz
+    linux-arm64: sha256:1c4d69f2a092bd47cb180e58a4aab7b9637101ced928252458c7d41a7f7fa71d
+    # https://github.com/jgm/pandoc/releases/download/3.10.2/pandoc-3.10.2-linux-amd64.tar.gz
+    linux-amd64: sha256:c7edd535941c48be6a362081a748272837de81ae11777202d9c341d3d8261c9a
+    # https://github.com/jgm/pandoc/releases/download/3.10.2/pandoc-3.10.2-windows-x86_64.zip
+    windows-x86_64: sha256:52487faaa63f8cef5363d5a771097da001228d61c6f44f32ed41b27a98c0278c
+  '3.11':
+    # https://github.com/jgm/pandoc/releases/download/3.11/pandoc-3.11-linux-arm64.tar.gz
+    linux-arm64: sha256:56ed5566ec41d22ec9ee0704e6ac0b98ba102e92384efd5306173a22d314c79a
+    # https://github.com/jgm/pandoc/releases/download/3.11/pandoc-3.11-linux-amd64.tar.gz
+    linux-amd64: sha256:37edb3bbcf722f921a009941bf5874e2e0c09263226c9b4a2d980788cb062ab6
+    # https://github.com/jgm/pandoc/releases/download/3.11/pandoc-3.11-windows-x86_64.zip
+    windows-x86_64: sha256:2ab72baf2399450e148ddf7a2a8689806c42e1bba71862b57e220fd9b8456d3d
+  '3.12':
+    # https://github.com/jgm/pandoc/releases/download/3.12/pandoc-3.12-linux-arm64.tar.gz
+    linux-arm64: sha256:6cefcf7100e23a99447c26f89d1ff5b253f3407fcef99a9e27ae06f3ed16cb82
+    # https://github.com/jgm/pandoc/releases/download/3.12/pandoc-3.12-linux-amd64.tar.gz
+    linux-amd64: sha256:67d7d011fed8c8543306022b985b9b2499ab9b74818df91d8727c7e9ebc5ba06
+    # https://github.com/jgm/pandoc/releases/download/3.12/pandoc-3.12-windows-x86_64.zip
+    windows-x86_64: sha256:2a77ebc2517d13e95056e76b1cd5b574cfe958ac61aa6058117d80c22ca19b79
+  '3.12.1':
+    # https://github.com/jgm/pandoc/releases/download/3.12.1/pandoc-3.12.1-linux-arm64.tar.gz
+    linux-arm64: sha256:445d96fd08801fe636cab1158b4f017ee320ac3b7446328b4fe2f902117b19b9
+    # https://github.com/jgm/pandoc/releases/download/3.12.1/pandoc-3.12.1-linux-amd64.tar.gz
+    linux-amd64: sha256:d0c90410e90204c9ca83b8539fac5c7aed01fd537207e4585849f8abc5df20b8
+    # https://github.com/jgm/pandoc/releases/download/3.12.1/pandoc-3.12.1-windows-x86_64.zip
+    windows-x86_64: sha256:6ef431cb20b2c24a0371fc19200dc49d452be54b1b5c9239f3462841ef53e587
+  '3.13':
+    # https://github.com/jgm/pandoc/releases/download/3.13/pandoc-3.13-linux-arm64.tar.gz
+    linux-arm64: sha256:21e1d4ba09bd0b334590d204580fd4f6629b21be4ab6a32b26cc98982e9e0c68
+    # https://github.com/jgm/pandoc/releases/download/3.13/pandoc-3.13-linux-amd64.tar.gz
+    linux-amd64: sha256:38aa33b325a2bc96a4c39409631212db55702f564250bcdbead180b3bf646389
+    # https://github.com/jgm/pandoc/releases/download/3.13/pandoc-3.13-windows-x86_64.zip
+    windows-x86_64: sha256:23e1f2e978a3df80db8bf65c9c59534f41a23140480cfb4f783a882ab7dc6a4e
+  '3.14':
+    # https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-linux-arm64.tar.gz
+    linux-arm64: sha256:c692f3d78a415741bbbac4cdbbbe26fa7edca1f43d2301b982fbf4009cc8cf7f
+    # https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-linux-amd64.tar.gz
+    linux-amd64: sha256:c5f4720cdefb3f7bdc5d07202ef579feef0d1370773c873804dd8fdaa8c4f1b8
+    # https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-windows-x86_64.zip
+    windows-x86_64: sha256:0144b96e8c7b023fd382ec5ef5bdc475e873f1019d6fa72502492df2c9a94a3b
